@@ -98,7 +98,7 @@ tests = [
     "dvc-ssh",
     "filelock",
     "flaky",
-    "pytest<8,>=7",
+    "pytest>=7,<9",
     "pytest-cov",
     "pytest-docker>=1,<2",
     "pytest-lazy-fixture",
